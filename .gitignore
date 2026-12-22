@@ -1,0 +1,42 @@
+# Secrets and local config
+.env
+.env.*
+!.env.example
+.token
+*.pem
+*.der
+developer_key*
+watch/developer_key*
+
+# Runtime data (may contain personal food logs)
+data/
+notes/
+export/
+server/data/
+*.ogg
+!server/tests/fixtures/*.ogg
+*.wav
+!server/tests/fixtures/*.wav
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Connect IQ build artifacts
+watch/bin/
+watch/gen/
+watch/.build/
+watch/.build
+*.prg
+*.prg.debug.xml
+*.iq
+*.debug.xml
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
