@@ -1,0 +1,7 @@
+<properties>
+    <!-- Public https:// URL of the receiver. Empty until configured.
+         Sideloaded builds can bake values in with watch/build.sh --bake. -->
+    <property id="serverUrl" type="string"></property>
+    <!-- Letters and digits only. Must match FOODLOGGER_TOKEN on the server. -->
+    <property id="token" type="string"></property>
+</properties>

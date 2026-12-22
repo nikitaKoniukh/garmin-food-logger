@@ -1,0 +1,5 @@
+<strings>
+    <string id="AppName">Food Logger</string>
+    <string id="ServerUrlTitle">Server URL (https://...)</string>
+    <string id="TokenTitle">Token (letters and digits)</string>
+</strings>
