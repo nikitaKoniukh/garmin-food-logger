@@ -1,0 +1,4 @@
+# Optional speech-to-text. The HTTP receiver itself uses only the Python
+# standard library. Pin av so faster-whisper can decode audio.
+faster-whisper>=1.1.0
+av<14
